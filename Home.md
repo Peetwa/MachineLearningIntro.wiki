@@ -1,0 +1,24 @@
+# Welcome To Machine Learning with Keras
+## Installation
+1. I would recommend installing an Anaconda Distribution of Python 
+
+**Here:** https://www.anaconda.com/distribution/#download-section
+
+2. Switch to Python 3.6.7
+
+`conda install python=3.6.7`
+
+3. Python Packages
+
+`pip install tensorflow`
+
+`pip install keras`
+
+## Getting Started
+### Read
+https://towardsdatascience.com/machine-learning-for-beginners-d247a9420dab
+
+### Code Along
+https://www.tensorflow.org/tutorials/keras/basic_classification
+
+
