@@ -24,3 +24,12 @@ https://www.tensorflow.org/tutorials/keras/basic_classification
 **Follow my repo example for reading in data and organizing it for training I recommend downloading your own images and organize them into folders**
 
 https://github.com/Peetwa/SnakeClassifier
+
+
+***
+
+# Concepts
+
+## Data Generators
+### Why do we use them?
+When working with really large data sets it is not always possible to load it all into memory. Data generators allow us to 
