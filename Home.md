@@ -1,5 +1,5 @@
 # Welcome To Machine Learning with Keras
-## Installation
+## CPU Installation
 1. I would recommend installing an Anaconda Distribution of Python 
 
 **Here:** https://www.anaconda.com/distribution/#download-section
@@ -13,6 +13,29 @@
 `pip install tensorflow`
 
 `pip install keras`
+
+## GPU Installation
+
+### Python Install
+
+1. **windows python 3.6.8: ** https://www.python.org/ftp/python/3.6.8/python-3.6.8.exe
+
+2. **macos python 3.6.8: ** https://www.python.org/ftp/python/3.6.8/python-3.6.8-macosx10.9.pkg
+
+### Software Requirements
+
+[NVIDIA® GPU drivers](https://www.nvidia.com/drivers) —CUDA 10.0 requires 410.x or higher.
+
+[CUDA® Toolkit](https://developer.nvidia.com/cuda-zone) —TensorFlow supports CUDA 10.0 (TensorFlow >= 1.13.0)
+
+[CUPTI](http://docs.nvidia.com/cuda/cupti/) ships with the CUDA Toolkit.
+
+[cuDNN SDK](https://developer.nvidia.com/cudnn) (>= 7.4.1)
+
+(Optional) [TensorRT 5.0](https://docs.nvidia.com/deeplearning/sdk/tensorrt-install-guide/index.html) to improve latency and throughput for inference on some models.
+
+### Tensorflow
+`pip install tensorflow-gpu`
 
 ## Getting Started
 ### Read
