@@ -26,6 +26,8 @@
 
 [CUDA® Toolkit](https://developer.nvidia.com/cuda-zone) —TensorFlow supports CUDA 10.0 (TensorFlow >= 1.13.0)
 
+*  [cuDNN Installation Guide](https://docs.nvidia.com/deeplearning/sdk/cudnn-install/index.html)
+
 [CUPTI](http://docs.nvidia.com/cuda/cupti/) ships with the CUDA Toolkit.
 
 [cuDNN SDK](https://developer.nvidia.com/cudnn) (>= 7.4.1)
