@@ -1,8 +1,6 @@
 # Welcome To Machine Learning with Keras
 ## CPU Installation
-1. I would recommend installing an Anaconda Distribution of Python 
-
-**Here:** https://www.anaconda.com/distribution/#download-section
+1. I would recommend installing an [Anaconda Distribution of Python](https://www.anaconda.com/distribution/#download-section) 
 
 2. Switch to Python 3.6.7
 
