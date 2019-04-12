@@ -16,9 +16,9 @@
 
 ### Python Install
 
-1. **windows python 3.6.8: ** https://www.python.org/ftp/python/3.6.8/python-3.6.8.exe
+1. **windows python 3.6.8:** https://www.python.org/ftp/python/3.6.8/python-3.6.8.exe
 
-2. **macos python 3.6.8: ** https://www.python.org/ftp/python/3.6.8/python-3.6.8-macosx10.9.pkg
+2. **macos python 3.6.8:** https://www.python.org/ftp/python/3.6.8/python-3.6.8-macosx10.9.pkg
 
 ### Software Requirements
 
